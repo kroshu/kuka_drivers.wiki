@@ -1,4 +1,4 @@
-## iiQka driver (RSI)
+## iiQKA.OS2 driver (RSI)
 
 ### Setup
 
